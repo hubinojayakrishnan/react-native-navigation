@@ -22,7 +22,7 @@
   "main": "lib/dist/src/index.js",
   "typings": "lib/dist/src/index.d.ts",
   "scripts": {
-    "build": "node ./scripts/build",
+    "build": "node init && node ./scripts/build",
     "watch": "node ./scripts/watch",
     "xcode": "open playground/ios/playground.xcworkspace",
     "studio": "studio playground/android",
@@ -30,7 +30,7 @@
     "uninstall-android": "cd playground/android && ./gradlew uninstallAll",
     "clean": "node ./scripts/clean",
     "prestart": "npm run build",
-    "start": "node ./scripts/start",
+    "start": "node init && node ./scripts/start",
     "pretest-js": "npm run build",
     "test-js": "node ./scripts/test-js",
     "pod-install-new-arch": "cd playground/ios && BUNDLE_GEMFILE=../../Gemfile BUNDLE_PATH=~/gems/ bundle install && RCT_NEW_ARCH_ENABLED=1 bundle exec pod install",
